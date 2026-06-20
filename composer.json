@@ -1,0 +1,35 @@
+{
+  "name": "roots/sage11-modular-blocks-demo",
+  "type": "wordpress-theme",
+  "license": "MIT",
+  "description": "WordPress Sage 11 theme demonstrating enterprise Gutenberg block architecture.",
+  "homepage": "https://github.com/example/sage11-modular-blocks-demo",
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.2",
+    "roots/acorn": "^5.0",
+    "log1x/acf-composer": "^3.0"
+  },
+  "require-dev": {
+    "laravel/pint": "^1.13"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true,
+    "allow-plugins": {
+      "composer/installers": true
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "scripts": {
+    "post-autoload-dump": [
+      "Roots\\Acorn\\ComposerScripts::postAutoloadDump"
+    ]
+  }
+}
