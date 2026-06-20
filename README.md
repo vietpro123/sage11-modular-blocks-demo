@@ -14,18 +14,6 @@ A professional, engineering-focused WordPress theme demonstration repository sho
 
 ## 🏗️ Architecture Overview
 
-This repository integrates best practices in modern software engineering with WordPress theme development. The architecture utilizes a decoupled approach that separates field configuration, business logic, data processing, and template presentation.
-
-```mermaid
-graph TD
-    ACF[ACF Pro Custom Fields] -->|Raw Field Input| BC[Block Controller: FullWidthCta]
-    BC -->|Direct View Injection| VC[View Composer: FullWidthCtaComposer]
-    BS[Service Layer: ButtonService] -->|Inject Dependency| VC
-    VC -->|Normalize Data DTO| BT[Blade Template: full-width-cta.blade]
-    BT -->|Render Layout| SC[Component: section-container]
-    BT -->|Render Component| BP[Partial: button.blade]
-```
-
 ### 1. WordPress Bedrock
 Provides a modern development stack for WordPress:
 *   **Dependency Management**: Handles WordPress core, plugins, and themes via Composer.
